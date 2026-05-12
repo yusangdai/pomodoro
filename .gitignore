@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+pomodoro_data.json
+.DS_Store
+.cursor/
+.vscode/
+.idea/
